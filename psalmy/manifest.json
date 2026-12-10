@@ -129,10 +129,10 @@
     {
       "id": "chunk-001",
       "file": "index.html",
-      "xpath": "/TEI/text/div[1]",
+      "xpath": "/TEI/text/front/titlePage[1]",
       "prev": null,
       "next": null,
-      "xml_id": "index",
+      "xml_id": null,
       "run": "home"
     },
     {
@@ -1865,7 +1865,7 @@
     }
   ],
   "fragments": {
-    "nav": "<ul class=\"tei-list tei-list4\">\n  <li class=\"tei-item tei-item27\"><a class=\"tei-ref tei-ref2\" href=\"index.html\">Home</a></li>\n  <li class=\"tei-item tei-item27\"><a class=\"tei-ref tei-ref2\" href=\"REF-ELEMENTS.html\">Elements</a></li>\n  <li class=\"tei-item tei-item27\"><a class=\"tei-ref tei-ref2\" href=\"REF-CLASSES-MODEL.html\">Model classes</a></li>\n  <li class=\"tei-item tei-item27\"><a class=\"tei-ref tei-ref2\" href=\"REF-CLASSES-ATTS.html\">Attribute classes</a></li>\n  <li class=\"tei-item tei-item27\"><a class=\"tei-ref tei-ref2\" href=\"REF-ATTS.html\">Attributes</a></li>\n  <li class=\"tei-item tei-item27\"><a class=\"tei-ref tei-ref2\" href=\"REF-MACROS.html\">Macros</a></li>\n</ul>"
+    "nav": "<ul class=\"tei-list tei-list5\">\n  <li class=\"tei-item tei-item28\"><a class=\"tei-ref tei-ref2\" href=\"index.html\">Home</a></li>\n  <li class=\"tei-item tei-item28\"><a class=\"tei-ref tei-ref2\" href=\"REF-ELEMENTS.html\">Elements</a></li>\n  <li class=\"tei-item tei-item28\"><a class=\"tei-ref tei-ref2\" href=\"REF-CLASSES-MODEL.html\">Model classes</a></li>\n  <li class=\"tei-item tei-item28\"><a class=\"tei-ref tei-ref2\" href=\"REF-CLASSES-ATTS.html\">Attribute classes</a></li>\n  <li class=\"tei-item tei-item28\"><a class=\"tei-ref tei-ref2\" href=\"REF-ATTS.html\">Attributes</a></li>\n  <li class=\"tei-item tei-item28\"><a class=\"tei-ref tei-ref2\" href=\"REF-MACROS.html\">Macros</a></li>\n</ul>"
   },
   "anchors": {
     "identifiers": "identifiers.html",
@@ -1896,6 +1896,8 @@
     "facsimiles-pages-lines-and-columns": "facsimiles-pages-lines-and-columns.html",
     "facsimiles-pages-lines-and-columns-pages": "facsimiles-pages-lines-and-columns.html",
     "gi-pb-cb-egXML-mt": "facsimiles-pages-lines-and-columns.html",
+    "PK-001": "facsimiles-pages-lines-and-columns.html",
+    "PK-pb-001": "facsimiles-pages-lines-and-columns.html",
     "facsimiles-pages-lines-and-columns-facsimiles": "facsimiles-pages-lines-and-columns.html",
     "gi-facs-hub-egXML-mt": "facsimiles-pages-lines-and-columns.html",
     "PK-pb-013": "facsimiles-pages-lines-and-columns.html",
@@ -1917,17 +1919,17 @@
     "metadata-teiheader": "metadata-teiheader.html",
     "metadata-teiheader-title-and-contributors-titlestmt": "metadata-teiheader.html",
     "ex-fileDesc-bibl": "metadata-teiheader.html",
-    "PF1395": "metadata-teiheader.html",
+    "PF1405": "metadata-teiheader.html",
     "metadata-teiheader-responsibility-statements": "metadata-teiheader.html",
     "ex-respStmt-bibl": "metadata-teiheader.html",
     "metadata-teiheader-description-of-sources-and-witnesses": "metadata-teiheader.html",
     "gi-bibl-egXML": "metadata-teiheader.html",
+    "PF1395": "metadata-teiheader.html",
     "REF-ELEMENTS": "REF-ELEMENTS.html",
     "REF-CLASSES-MODEL": "REF-CLASSES-MODEL.html",
     "REF-CLASSES-ATTS": "REF-CLASSES-ATTS.html",
     "REF-MACROS": "REF-MACROS.html",
     "REF-ATTS": "REF-ATTS.html",
-    "index": "index.html",
     "ref-body": "ref-body.html",
     "gi-body-egXML-vp": "ref-body.html",
     "ref-div": "ref-div.html",
